@@ -1,0 +1,55 @@
+*{
+  text-decoration: none;
+  list-style: none;
+}
+#productSlider {
+  scroll-behavior: smooth;
+  scrollbar-width: none;        
+}
+
+#productSlider::-webkit-scrollbar {
+  display: none;                
+}
+#productSlider2 {
+  scroll-behavior: smooth;
+  scrollbar-width: none;        
+}
+
+#productSlider2::-webkit-scrollbar {
+  display: none;                
+}
+#productSlider3 {
+  scroll-behavior: smooth;
+  scrollbar-width: none;        
+}
+
+#productSlider3::-webkit-scrollbar {
+  display: none;                
+}
+#productSlider4 {
+  scroll-behavior: smooth;
+  scrollbar-width: none;        
+}
+
+#productSlider4::-webkit-scrollbar {
+  display: none;                
+}
+
+.searchbar{
+  padding-right: 200px;
+}
+.searchinput{
+  width: 650px;
+  background-color: rgba(184, 183, 183, 0.374);
+}
+.searchbutton{
+  margin-left: 20px;
+  color: black;
+  border: none;
+}
+.searchsecond{
+  margin-left: 30px;
+}
+.headernew{
+  margin-left: 30px;
+}
